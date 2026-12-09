@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>青楼梦AI · 互动故事与剧情创作</title>
+  <meta name="description" content="在青楼梦AI，进入小说里的一个场景，用行动、台词和选择推进故事。也可以创作场景，或阅读其他梦友公开的剧情。">
+  <link rel="canonical" href="https://qingloumeng1-cell.github.io/">
+  <style>
+    :root { color-scheme: light; --paper:#f9f4f3; --white:#fffafa; --ink:#352234; --muted:#6d5567; --plum:#853b5a; --line:#e6d5dc; --serif:"Songti SC","Noto Serif CJK SC",SimSun,serif; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.8 system-ui,sans-serif; }
+    a { color:var(--plum); text-underline-offset:.22em; }
+    a:focus-visible { outline:2px solid var(--plum); outline-offset:4px; }
+    h1,h2,h3,p { margin:0; }
+    h1,h2,h3 { font-family:var(--serif); line-height:1.35; }
+    .bar,.wrap { width:min(100% - 40px, 1000px); margin-inline:auto; }
+    .bar { min-height:72px; display:flex; justify-content:space-between; align-items:center; gap:12px; }
+    .brand { display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none; font-weight:700; }
+    .seal { width:32px; height:32px; display:grid; place-items:center; background:var(--plum); color:white; border-radius:6px; font:700 20px var(--serif); }
+    .hero { position:relative; isolation:isolate; overflow:hidden; border-block:1px solid var(--line); text-align:center; padding:clamp(74px,11vw,138px) 20px; background:radial-gradient(ellipse at 50% 62%,var(--white) 8%,#f6e7eb 64%,#ead3df); }
+    .hero::before,.hero::after { content:""; position:absolute; z-index:-1; inset-block:-60% -20%; width:clamp(160px,32vw,510px); opacity:.48; background:repeating-linear-gradient(92deg, #dab5c4, #f5e5eb 46px, #e1bdcd 80px); border-radius:0 0 95% 0; }
+    .hero::before { left:-12%; transform:rotate(11deg); }
+    .hero::after { right:-12%; transform:scaleX(-1) rotate(11deg); }
+    .kicker { color:var(--plum); letter-spacing:.2em; font-size:.83rem; font-weight:700; }
+    h1 { margin-top:14px; font-size:clamp(60px,11vw,112px); letter-spacing:-.05em; }
+    .tagline { font:700 clamp(24px,5vw,36px)/1.5 var(--serif); text-wrap:balance; margin-top:12px; }
+    .intro { max-width:32em; margin:18px auto 0; color:var(--muted); text-wrap:pretty; }
+    .actions { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:12px 24px; margin-top:28px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:8px 26px; border-radius:999px; background:var(--plum); color:#fff; font-weight:700; text-decoration:none; }
+    .btn:hover { background:#6f2948; }
+    .section { padding-block:clamp(46px,7vw,80px); }
+    .section + .section { border-top:1px solid var(--line); }
+    h2 { font-size:clamp(28px,4vw,40px); margin-top:8px; }
+    .desc { color:var(--muted); margin-top:12px; max-width:45em; }
+    .grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:24px; }
+    .card { background:var(--white); border:1px solid var(--line); border-radius:12px; padding:22px; }
+    .card h3 { font-size:23px; margin-block:6px 8px; }
+    .card p { color:var(--muted); }
+    .scenes { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .scenes a { display:inline-flex; align-items:center; min-height:44px; margin-top:12px; font-weight:700; }
+    footer { border-top:1px solid var(--line); text-align:center; padding:30px 20px; color:var(--muted); font-size:.9rem; }
+    @media (max-width:640px) {
+      .grid,.scenes { grid-template-columns:1fr; }
+      .hero::before,.hero::after { opacity:.28; }
+    }
+  </style>
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="#top"><span class="seal" aria-hidden="true">梦</span>青楼梦AI</a>
+    <a href="https://ai.qingloumeng.com.co/help">新手帮助</a>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="title">
+      <p class="kicker">互动故事 · 场景演绎</p>
+      <h1 id="title">青楼梦AI</h1>
+      <p class="tagline">走进故事，演绎你的剧情</p>
+      <p class="intro">选一个小说场景，以自己或某个角色的身份登场。下一句怎么说、下一步怎么走，由你决定，AI 会根据你的行动接着演。</p>
+      <div class="actions">
+        <a class="btn" href="https://ai.qingloumeng.com.co/">开始体验 <span aria-hidden="true">&nbsp;↗</span></a>
+        <a href="#play">先看看怎么玩</a>
+      </div>
+    </section>
+    <div class="wrap">
+      <section id="play" class="section">
+        <p class="kicker">第一段剧情</p>
+        <h2>从一个场景开场</h2>
+        <div class="grid">
+          <article class="card">
+            <p class="kicker">第一步</p>
+            <h3>选场景</h3>
+            <p>挑一段感兴趣的故事，先看看发生了什么，有哪些人物。</p>
+          </article>
+          <article class="card">
+            <p class="kicker">第二步</p>
+            <h3>定身份</h3>
+            <p>决定以谁的身份登场、与谁同台，以及这次想做成什么。</p>
+          </article>
+          <article class="card">
+            <p class="kicker">第三步</p>
+            <h3>推进剧情</h3>
+            <p>点「拉开帷幕」，再写下行动或台词，也可以选系统推荐的行动。</p>
+          </article>
+        </div>
+        <p class="desc">开场和后续演绎都会消耗梦点，具体费用以站内页面为准。</p>
+      </section>
+      <section class="section">
+        <p class="kicker">官网场景</p>
+        <h2>翻开《红楼梦》的一幕</h2>
+        <p class="desc">同一段小说，不同的登场身份、行动和选择，可以演出不同的剧情。</p>
+        <div class="grid scenes">
+          <article class="card">
+            <p>《红楼梦》</p>
+            <h3>一坠炕前，宝玉复醒</h3>
+            <a href="https://ai.qingloumeng.com.co/uploads/content/story-bible-scenes/a66956611ef16001d83245e55ad76b9d.png">查看官网封面 <span aria-hidden="true">&nbsp;↗</span></a>
+          </article>
+          <article class="card">
+            <p>《红楼梦》</p>
+            <h3>那块玉，原来和尚曾取去</h3>
+            <a href="https://ai.qingloumeng.com.co/uploads/content/story-bible-scenes/1bc9c2a57e39354fade3d9d605349f31.png">查看官网封面 <span aria-hidden="true">&nbsp;↗</span></a>
+          </article>
+        </div>
+      </section>
+      <section class="section">
+        <h2>写自己的场景，也读别人的故事</h2>
+        <p class="desc">你可以用已有的故事圣经创作场景，也可以上传小说资料来生成故事圣经。演绎出的剧情可以公开发布，其他梦友也能阅读。</p>
+        <p class="desc"><a href="https://ai.qingloumeng.com.co/">去青楼梦AI逛逛 <span aria-hidden="true">↗</span></a></p>
+      </section>
+    </div>
+  </main>
+  <footer>青楼梦AI · 让每个故事，都有一段回响。</footer>
+</body>
+</html>
