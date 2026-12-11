@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://qingloumeng1-cell.github.io/sitemap.xml
