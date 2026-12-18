@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://about.xunmengai.uk/sitemap.xml
+Sitemap: https://qingloumeng1-cell.github.io/sitemap.xml
